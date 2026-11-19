@@ -27,7 +27,7 @@ const AGENT_FREE = {
 const LUNA_HIGH = piAgent("openai/gpt-6-luna:high")
 const LUNA_XHIGH = piAgent("openai/gpt-6-luna:xhigh")
 const LUNA_MAX = piAgent("openai/gpt-6-luna:max")
-const SOL_HIGH = piAgent("openai/gpt-6.1-sol:high")
+const SOL_HIGH = piAgent("openai/gpt-6.2-sol:high")
 
 const AGENT_OPENAI = {
   // luna medium is too dumb
